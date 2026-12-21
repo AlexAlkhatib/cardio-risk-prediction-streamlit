@@ -1,25 +1,26 @@
-# 🎈 Blank app template
+# ❤️ Cardiovascular Risk Prediction
 
-A simple Streamlit app template for you to modify!
+Tableau de bord Streamlit qui explore des données médicales et prédit
+le risque de maladie cardiovasculaire avec un modèle de Machine Learning.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+Cette application est un projet de démonstration. Une prédiction n'est
+pas un diagnostic médical.
 
-### How to run it on your own machine
+## Dépendances
 
-Prerequisite: install `uv` if you don't already have it.
+Voir `requirements.txt`.
+
+## Lancer en local
 
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://cardio-risk-prediction-app.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déploiement
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+Sur Streamlit Community Cloud, collez le contenu de `streamlit_app.py`
+dans `streamlit_app.py` et le contenu de `requirements.txt` dans
+`requirements.txt`.
